@@ -1,4 +1,4 @@
-ARG UPSTREAM_IMAGE=eceasy/cli-proxy-api:v8.1.11@sha256:17eeaa3cd165f5ea7898b5e0b9fefd63a3c6ee4eaa9d6b1b49a3dbf8adfc0c39
+ARG UPSTREAM_IMAGE=eceasy/cli-proxy-api:v8.1.12@sha256:10faff67f15cc75e31e1720254789dc165ab4b933b51de5cfd43d1212ae14a83
 FROM golang:1.26-bookworm AS build
 WORKDIR /src
 COPY go.mod go.sum ./
