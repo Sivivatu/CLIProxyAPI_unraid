@@ -1,6 +1,6 @@
 {
   "repository": "router-for-me/CLIProxyAPI",
-  "version": "v8.1.41",
-  "digest": "sha256:46474397d01c8c1e982a252e4abda1def7bd07f4f342629dc9d8c4b9a71b1155",
-  "release_url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.41"
+  "version": "v8.1.43",
+  "digest": "sha256:f81318c6c6cefa5150a3e1887e584b65ce52a5d3edfb0bd7842f91566ecf0dc7",
+  "release_url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.43"
 }
